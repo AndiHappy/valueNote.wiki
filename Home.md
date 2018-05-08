@@ -1,1 +1,2 @@
-Welcome to the note wiki!
+TODO:
+1. 锁的机制原理的存在
